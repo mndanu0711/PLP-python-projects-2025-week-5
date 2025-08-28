@@ -1,0 +1,20 @@
+#smartphone class with attributes,constructor,methods, and inheritance
+class device:
+    def __init__(self,brand,model):
+        self.brand = brand
+        self.model = model
+
+        def device_info(self):
+            return f"{self.brand} {self.model}"
+        
+        class smartphone(device):#inheriting from device
+            def__init__(self,brand,model,os,storage):
+            super().__init__(brand,model)
+            #parent constructor
+            self.os = OS
+            self.storage = storage
+            self._battery = 100 #protected attribute
+            def make_call(self,number):
+                return f"installing{app name} on {self.device_info()}..."
+        
+        pass
